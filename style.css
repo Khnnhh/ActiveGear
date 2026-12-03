@@ -1,0 +1,67 @@
+body {
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  background-color: #fcfcfc;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.page-content {
+  display: none;
+}
+
+.page-content.active {
+  display: block;
+}
+
+.nav-link.active {
+  color: #dc2626;
+}
+
+.filter-option.active {
+  color: #dc2626;
+  font-weight: 800;
+  border-left: 3px solid #dc2626;
+  padding-left: 12px;
+}
+
+.filter-option {
+  padding-left: 15px;
+  transition: all 0.2s;
+}
+
+.sidebar-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: #e5e7eb;
+  border-radius: 10px;
+}
+
+.group:hover .absolute {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.group .absolute::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  /* vùng đệm trên menu */
+  left: 0;
+  width: 100%;
+  height: 10px;
+}
